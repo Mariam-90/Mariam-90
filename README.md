@@ -12,7 +12,6 @@
 
 ## 🌱 About Me
 - 🎓 Software Engineering B.Sc graduate  
-- 🌿 Currently learning **Microservices with Java**  
 - 🐍 Strong in **Python** for automation, backend, and DevOps scripting  
 - 🚀 Passionate about **Backend, DevOps, and Full-Stack development**  
 - 🤝 Open to collaborating on real-world DevOps / Software projects  
