@@ -5,7 +5,7 @@
 
 <!-- ============ SUBTITLE ============ -->
 <p align="center">
-✨ Software Engineer (SCE) | DevOps Student (Oasis Capital Israel) ✨
+✨ Software Engineer (SCE) ✨
 </p>
 
 ---
